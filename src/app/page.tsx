@@ -7,6 +7,7 @@ import Services from '@/components/Services/Services';
 import WhyChooseUs from '@/components/WhyChooseUs/WhyChooseUs';
 import HowItWorks from '@/components/HowItWorks/HowItWorks';
 import OurWork from '@/components/OurWork/OurWork';
+import Newsletter from '@/components/Newsletter/Newsletter';
 import Reviews from '@/components/Reviews/Reviews';
 import FAQ from '@/components/FAQ/FAQ';
 import CallToAction from '@/components/CallToAction/CallToAction';
@@ -23,6 +24,7 @@ export default function Home() {
       <WhyChooseUs />
       <HowItWorks />
       <OurWork />
+      <Newsletter />
       <Reviews />
       <FAQ />
       <CallToAction />

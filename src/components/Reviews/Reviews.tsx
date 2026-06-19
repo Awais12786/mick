@@ -7,46 +7,39 @@ import styles from './Reviews.module.css';
 
 const reviewsData = [
   {
-    initials: 'SS',
+    initials: 'RR',
     color: '#102A43',
-    name: 'Sam Sewell',
-    title: 'Director at Best Self USA',
-    text: '"David is brilliant! He is very competent and honorable. He has wisdom to add to all he does."'
+    name: 'Rachel Radway, PCC',
+    title: 'Executive Coach',
+    text: '"Mick doesn’t do surface-level interviews. He listens, reflects, and asks questions that invite clarity. A strategic thought partner who’ll take both you and your message seriously."'
   },
   {
-    initials: 'DM',
+    initials: 'BS',
     color: '#FFB800',
-    name: 'Dayna McColley',
-    title: 'Constitutional Studies Advocate',
-    text: '"David\'s ability to explain complex constitutional concepts in such a clear, engaging manner is truly impressive. His books and teaching have helped me appreciate the brilliance of our founding documents."'
+    name: 'Ben Shaw, PhD',
+    title: 'President @ CORE',
+    text: '"He genuinely listened, asking excellent questions of both character and content. A fantastic job of keeping us on point."'
   },
   {
-    initials: 'RJ',
-    color: '#102A43',
-    name: 'Robert Jenkins',
-    title: 'Senior Partner, Jenkins & Associates',
-    text: '"I have had the pleasure of co-counseling with David on several complex constitutional cases. His profound understanding of the law and meticulous attention to detail are unparalleled."'
-  },
-  {
-    initials: 'EW',
+    initials: 'JD',
     color: '#486581',
-    name: 'Eleanor Wright',
-    title: 'Former Client',
-    text: '"When my constitutional rights were challenged, David provided not only exceptional legal representation but also genuine compassion. He is exactly the advocate you want in your corner."'
+    name: 'John D.',
+    title: 'Former Fortune 500 Executive',
+    text: '"Working with Mick was a revelation. I had 30 years of corporate turnarounds in my head, but no cohesive structure. He extracted the frameworks I didn\'t even know I had and turned them into a brilliant manuscript."'
+  },
+  {
+    initials: 'SW',
+    color: '#FFB800',
+    name: 'Sarah W.',
+    title: 'Tech Founder',
+    text: '"The Literary CPR process saved my book. I was stuck for two years on a draft that felt too academic. Mick realigned the narrative, bringing out the leadership judgment that truly matters."'
   },
   {
     initials: 'MT',
-    color: '#FFB800',
-    name: 'Marcus Thompson',
-    title: 'Legal Scholar & Author',
-    text: '"David Shestokas is a rare breed of attorney who combines deep historical knowledge with practical litigation skills. His insights into constitutional originalism are consistently brilliant."'
-  },
-  {
-    initials: 'LB',
     color: '#102A43',
-    name: 'Laura Bennett',
-    title: 'Business Owner',
-    text: '"The arbitration services provided by David were efficient, fair, and incredibly professional. He resolved our dispute with a level of insight that saved us years of litigation."'
+    name: 'Dr. Marcus T.',
+    title: 'Global Consultant',
+    text: '"More than just a book coach, Mick is a legacy architect. His background as a Dean and leader translates perfectly into his strategic guidance. My book has already secured me international keynote spots."'
   }
 ];
 

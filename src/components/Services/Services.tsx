@@ -7,30 +7,30 @@ import styles from './Services.module.css';
 // Using an array allows us to map the identical cards dynamically
 const servicesData = [
   {
-    title: 'Civil Litigation & Arbitration',
-    text: 'Serving as a State of Illinois Arbitrator and representing clients in complex civil litigation matters.',
-    icon: 'gavel',
+    title: 'Executive Book Coaching',
+    text: 'A step-by-step accountability structure for busy founders to turn ideas into published authority.',
+    icon: 'menu_book',
     blobClass: styles.blobBlue,
     link: '#contact',
   },
   {
-    title: 'Constitutional Law Consulting',
-    text: 'Consulting for individuals, organizations, and legal bodies on Constitutional principles and rights.',
-    icon: 'policy',
+    title: 'Ghostwriting & Editing',
+    text: 'Turning raw frameworks and lived experience into premium, market-ready narratives.',
+    icon: 'edit_document',
     blobClass: styles.blobGold,
     link: '#contact',
   },
   {
-    title: 'Pro Bono Representation',
-    text: 'Proud provider of pro bono legal representation and counsel, including Salvation Army legal services.',
-    icon: 'volunteer_activism',
+    title: 'Manuscript Diagnostics',
+    text: 'Literary CPR for stuck projects. We revive half-written drafts and realign your core message.',
+    icon: 'monitor_heart',
     blobClass: styles.blobMint,
     link: '#contact',
   },
   {
-    title: 'Educational Speaking & Media',
-    text: 'Constitutional instruction, keynotes, and radio broadcasting as a host and commentator.',
-    icon: 'mic',
+    title: 'Authority Platform Strategy',
+    text: 'Leveraging your published book to secure speaking engagements, board seats, and consulting deals.',
+    icon: 'campaign',
     blobClass: styles.blobPeach,
     link: '#contact',
   }
@@ -43,10 +43,10 @@ export default function Services() {
         
         {/* SECTION HEADER */}
         <div className={styles.servicesHeader}>
-          <span className={styles.tagline}>Services & Expertise</span>
-          <h2 className={styles.heading}>Professional Legal Services</h2>
+          <span className={styles.tagline}>Core Services</span>
+          <h2 className={styles.heading}>Strategic Book & Authority Services</h2>
           <p className={styles.subheading}>
-            Dedicated to defending your rights, consulting on constitutional principles, and resolving disputes with integrity.
+            Extracting your core frameworks and turning your lived experience into published authority.
           </p>
         </div>
 

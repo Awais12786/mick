@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "David J. Shestokas | The People's Lawyer",
-  description: "Over 38 years of experience. Attorney, Arbitrator, and Author of Constitutional Sound Bites dedicated to upholding American liberty.",
+  title: "Dr. G. Mick Smith | Legacy Book Strategist for Executives & Founders",
+  description: "Transform your decades of leadership, expertise, and intellectual capital into a professionally positioned book. Executive Book Coaching, Ghostwriting, and Manuscript Diagnostics by Dr. G. Mick Smith.",
 };
 
 export default function RootLayout({
@@ -12,7 +12,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" className="scroll-smooth" suppressHydrationWarning>
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />

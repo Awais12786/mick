@@ -7,7 +7,7 @@ export default function CallToAction() {
   const [formData, setFormData] = useState({
     name: '',
     email: '',
-    phone: '',
+    linkedin: '',
     message: ''
   });
   const [status, setStatus] = useState('');
@@ -20,8 +20,8 @@ export default function CallToAction() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     console.log('Form Submitted:', formData);
-    setStatus('Thank you! Your message has been sent. David J. Shestokas will reach out to you shortly.');
-    setFormData({ name: '', email: '', phone: '', message: '' });
+    setStatus('Thank you! Your application has been sent. Dr. G. Mick Smith will reach out to you shortly.');
+    setFormData({ name: '', email: '', linkedin: '', message: '' });
   };
 
   return (
@@ -33,9 +33,9 @@ export default function CallToAction() {
         <div className={styles.ctaBlob2}></div>
         
         <div className={styles.ctaContent}>
-          <h2 className={styles.ctaTitle}>Ready to Protect Your Rights?</h2>
+          <h2 className={styles.ctaTitle}>Ready to Turn Your Experience Into a Legacy?</h2>
           <p className={styles.ctaText}>
-            Fill out the form below for a confidential consultation.
+            Apply for a private alignment session to determine if your life's work contains a book worth writing.
           </p>
 
           <form className={styles.ctaForm} onSubmit={handleSubmit}>
@@ -55,7 +55,7 @@ export default function CallToAction() {
                 <input 
                   type="email" 
                   name="email"
-                  placeholder="Email Address" 
+                  placeholder="Corporate Email Address" 
                   className={styles.formInput} 
                   value={formData.email}
                   onChange={handleChange}
@@ -66,11 +66,11 @@ export default function CallToAction() {
             
             <div className={styles.inputGroup}>
               <input 
-                type="tel" 
-                name="phone"
-                placeholder="Phone Number" 
+                type="url" 
+                name="linkedin"
+                placeholder="LinkedIn Profile URL" 
                 className={styles.formInput} 
-                value={formData.phone}
+                value={formData.linkedin}
                 onChange={handleChange}
                 required 
               />
@@ -79,7 +79,7 @@ export default function CallToAction() {
             <div className={styles.inputGroup}>
               <textarea 
                 name="message"
-                placeholder="Brief Description of Legal Issue" 
+                placeholder="What is the core idea you want to share?" 
                 className={styles.formTextarea} 
                 rows={4} 
                 value={formData.message}
@@ -89,7 +89,7 @@ export default function CallToAction() {
             </div>
 
             <button type="submit" className={styles.btnPrimary}>
-              Send Message
+              Request Strategy Session
             </button>
           </form>
 

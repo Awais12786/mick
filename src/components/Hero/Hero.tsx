@@ -22,27 +22,25 @@ export default function Hero() {
             <path d="M20 100 C 30 50, 70 30, 100 20" stroke="#102A43" strokeWidth="1.5" fill="transparent"/>
           </svg>
 
-          <span className={styles.subtitle}>Constitutional Law & Arbitration</span>
           <h1 className={styles.title}>
-            The People's Lawyer:<br />
-            Defending Your <span className={styles.highlight}>Constitutional</span><br />
-            Rights.
+            Write the Book.<br />
+            Grow the <span className={styles.highlight}>Business</span>.
           </h1>
           <p className={styles.description}>
-            Over 38 years of experience. Attorney, Arbitrator, and Author of Constitutional Sound Bites dedicated to upholding American liberty.
+            Legacy Book Strategist for Executives, Founders & Industry Experts. Transform your decades of trapped judgment, leadership, and intellectual capital into enduring influence and high-ticket opportunities.
           </p>
           
           <div className={styles.actions}>
             <Link href="#contact" className={`${styles.btn} ${styles.btnPrimary}`}>
-              Request a Free Consultation
+              Apply for a Legacy Session
             </Link>
-            <Link href="https://www.youtube.com/@ConstitutionalSoundBites" target="_blank" rel="noopener noreferrer" className={`${styles.btn} ${styles.btnPlay}`}>
+            <Link href="#media" className={`${styles.btn} ${styles.btnPlay}`}>
               <span className={styles.playIcon}>
                 <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                   <path d="M8 5V19L19 12L8 5Z"/>
                 </svg>
               </span>
-              Watch My Videos
+              Listen to Podcast
             </Link>
           </div>
         </div>
@@ -58,12 +56,10 @@ export default function Hero() {
           
           {/* Main Student Image */}
           <div className={styles.imageContainer}>
-            <Image 
-              src="https://media.licdn.com/dms/image/v2/D5603AQFVNR2o_rik9g/profile-displayphoto-crop_800_800/B56Zq8wkIQJkAI-/0/1764103440706?e=1783555200&v=beta&t=51u-ITqQRw1aeZ3zcVHr5d5IuJPjEJCVdtRQ73oFTg0" 
-              alt="David J. Shestokas - The People's Lawyer" 
-              width={320}
-              height={480}
-              unoptimized
+            <img 
+              src="https://media.licdn.com/dms/image/v2/D5603AQGIr_C9H4VGsg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1720208654959?e=1783555200&v=beta&t=Kso7VG1cp-eW3wP_WM6spmLjfykwkdHTZfdlakbvDyI" 
+              alt="G. Mick Smith, PhD" 
+              className="w-full h-full object-cover object-top"
             />
             
             {/* Floating Trust Badge/Card */}
@@ -74,8 +70,8 @@ export default function Hero() {
                 </svg>
               </div>
               <div className={styles.floatingText}>
-                <h4>38+ Years</h4>
-                <p>EXPERIENCE</p>
+                <h4>700+</h4>
+                <p>EPISODES</p>
               </div>
             </div>
           </div>

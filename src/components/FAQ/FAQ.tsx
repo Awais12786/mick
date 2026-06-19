@@ -6,24 +6,20 @@ import styles from './FAQ.module.css';
 
 const faqData = [
   {
-    question: 'What does a Constitutional Law Consultant do?',
-    answer: 'A consultant analyzes policies, case files, government actions, and legislation to ensure compliance with the U.S. Constitution and foundational legal principles.'
+    question: 'Do I need to be a professional writer to write a legacy book?',
+    answer: 'No. Most accomplished leaders don\'t have a writing problem—they have an extraction problem. My process helps isolate your hidden frameworks so you can write with absolute clarity.'
   },
   {
-    question: 'How does the arbitration process work in Illinois?',
-    answer: 'Arbitration is an alternative dispute resolution method where a neutral arbitrator resolves civil disputes out of court, offering a faster and less formal process than standard courtroom litigation.'
+    question: 'What is the core focus of the Idea-to-Author coaching?',
+    answer: 'It is a high-touch, step-by-step system designed to uncover the intellectual position your market values and translate it into a structured asset.'
   },
   {
-    question: 'What is David\'s background in public service?',
-    answer: 'David served as an Assistant State\'s Attorney in Cook County, Illinois, and played a significant role in expanding the Illinois Attorney General\'s Public Integrity Bureau.'
+    question: 'How does a book support my long-term corporate goals?',
+    answer: 'A properly positioned business book serves as a vehicle for high-ticket consulting, board service positions, global media visibility, and key speaking engagements.'
   },
   {
-    question: 'How can I obtain a copy of his books?',
-    answer: 'His books, including "Constitutional Sound Bites", are widely available in paperback, audiobook, and Kindle formats on Amazon and other major bookstores.'
-  },
-  {
-    question: 'Are consultation sessions confidential?',
-    answer: 'Yes, absolutely. All legal consultations are strictly confidential, adhering to attorney-client privilege guidelines.'
+    question: 'What exactly is Manuscript Diagnostics (Literary CPR)?',
+    answer: 'It is a specialized recovery strategy designed to review, realign, and rescue half-written drafts or stuck book projects that have lost momentum.'
   }
 ];
 
@@ -45,15 +41,15 @@ export default function FAQ() {
             <span className={styles.tagline}>Get Answers</span>
             <h2 className={styles.heading}>Frequently Asked <span>Questions</span></h2>
             <p className={styles.description}>
-              Find answers to common inquiries regarding David J. Shestokas\'s practice areas, books, constitutional consulting, and arbitration.
+              Find answers to common inquiries regarding Dr. G. Mick Smith's coaching process, manuscript diagnostics, and book strategy consulting.
             </p>
             
             <div className={styles.supportBox}>
-              <h3 className={styles.supportTitle}>Have a unique case?</h3>
+              <h3 className={styles.supportTitle}>Have a unique project?</h3>
               <p className={styles.supportText}>
-                David is available for consulting, keynotes, and media appearances. Reach out to discuss your specific needs.
+                Dr. Mick is available to discuss your specific manuscript or consulting needs.
               </p>
-              <Link href="#contact" className={styles.btn}>Contact David</Link>
+              <Link href="#contact" className={styles.btn}>Contact Dr. Mick</Link>
             </div>
           </div>
 

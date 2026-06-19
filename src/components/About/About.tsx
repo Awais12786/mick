@@ -11,58 +11,38 @@ export default function About() {
         
         {/* LEFT COLUMN: PHOTO WITH ORGANIC FRAME */}
         <div className={styles.visualColumn}>
-          
-          {/* Hand-drawn style decorative strokes above */}
-          <svg className={styles.abstractDecor} viewBox="0 0 100 50" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M5 45C25 25 55 5 95 10" stroke="#102A43" strokeWidth="1.5" strokeLinecap="round"/>
-            <path d="M15 48C32 30 60 12 92 22" stroke="#102A43" strokeWidth="1" strokeDasharray="2 2" strokeLinecap="round"/>
-          </svg>
-
-          {/* Soft behind shadow blob */}
-          <div className={styles.blobBackplate}></div>
-
-          {/* Animated dash-outline following the fluid shape */}
-          <svg className={styles.blobOutlineSvg} viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M50 5 C75 12, 90 25, 95 50 C92 75, 75 90, 50 95 C25 92, 10 75, 5 50 C12 25, 25 12, 50 5 Z" stroke="#FFB800" strokeWidth="0.8" fill="none"/>
-          </svg>
-
-          {/* Main Organic Image Blob Mask */}
-          <div className={styles.imageBlobMask}>
-            {/* Premium high-resolution student portrait styled placeholder */}
+          <div className="relative w-full aspect-video md:aspect-[4/3] rounded-2xl overflow-hidden shadow-lg">
             <img 
-              src="/about-us.jpg" 
-              alt="David J. Shestokas - Attorney and Author" 
+              src="/about-executive.jpg" 
+              alt="Executive leadership and corporate legacy" 
+              className="w-full h-full object-cover"
             />
           </div>
-
-          {/* Background dots element nested on left-bottom side */}
-          <div className={styles.visualDots}></div>
-
         </div>
 
         {/* RIGHT COLUMN: CONTENT WRITING */}
         <div className={styles.contentColumn}>
           
           {/* Welcome Tagline */}
-          <span className={styles.tagline}>The People's Lawyer</span>
+          <span className={styles.tagline}>THE RETIREMENT WAVE CRISIS</span>
           
           {/* Core Catchy Heading */}
           <h2 className={styles.heading}>
-            Meet David J. <span className={styles.highlight}>Shestokas</span>
+            Most leaders don't need help writing. They need help extracting <span className={styles.highlight}>trapped judgment</span>.
           </h2>
 
           {/* Main Paragraphs with precise semantic content formatting */}
           <p className={styles.description}>
-            David J. Shestokas earned his B.A. in Political Science from <strong>Bradley University</strong> and his Juris Doctor (cum laude) from <strong>The John Marshall Law School</strong>, where he served on the law review. He has also studied comparative constitutional law at <strong>Trinity College Dublin</strong>.
+            When a veteran founder or executive leaves, organizations preserve procedures but lose the pattern recognition and wisdom developed over decades. Information is abundant, but judgment is becoming scarce.
           </p>
 
           <p className={styles.description}>
-            Dedicated to defending citizens against government overreach, David's career includes expanding the Illinois Attorney General's Public Integrity Bureau. His mission is to empower individuals with constitutional knowledge and resolve legal disputes with honor and precision.
+            I help recognized experts extract their core frameworks and transform a lifetime of experience into a book that builds authority, strengthens influence, and creates lasting professional impact.
           </p>
 
           {/* Modernised Process Link CTA Button */}
-          <Link href="#books" className={styles.learnMoreBtn}>
-            <span className={styles.btnText}>Explore my publications and books</span>
+          <Link href="#contact" className={styles.learnMoreBtn}>
+            <span className={styles.btnText}>Book Strategy Call</span>
             <span className={styles.arrowCircle}>
               {/* Custom SVG arrow for ultra-sharp rendering */}
               <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">

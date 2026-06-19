@@ -6,33 +6,33 @@ import styles from './HowItWorks.module.css';
 const processSteps = [
   {
     stepNum: '01',
-    title: 'Initial Legal Assessment',
-    desc: 'We begin by analyzing the facts of your situation, reviewing documents, and identifying the key legal and constitutional questions at play.',
-    icon: 'find_in_page'
+    title: 'Extract & Identify',
+    desc: 'We identify the core idea that distinguishes your thinking and the frameworks hidden inside your experience.',
+    icon: 'psychology'
   },
   {
     stepNum: '02',
-    title: 'Constitutional Review & Strategy',
-    desc: 'David J. Shestokas designs a tailored legal framework, leveraging deep constitutional expertise to build a robust course of action.',
-    icon: 'schema'
+    title: 'Structure & Write',
+    desc: 'Transforming your intellectual capital into a coherent point of view that others can learn from and apply.',
+    icon: 'draw'
   },
   {
     stepNum: '03',
-    title: 'Action & Resolution',
-    desc: 'We initiate litigation, arbitration, or consulting processes to resolve your issue and defend your rights.',
-    icon: 'gavel'
+    title: 'Publish & Influence',
+    desc: 'Positioning the book as a strategic asset for your long-term legacy.',
+    icon: 'workspace_premium'
   }
 ];
 
 export default function HowItWorks() {
   return (
-    <section className={styles.processSectionWrapper}>
+    <section id="methodology" className={styles.processSectionWrapper}>
       <div className={styles.processContainer}>
         
         {/* SECTION HEADER */}
         <div className={styles.processHeader}>
           <span className={styles.processTagline}>Our Process</span>
-          <h2 className={styles.processHeading}>How It Works: Guided Legal Representation</h2>
+          <h2 className={styles.processHeading}>How It Works</h2>
         </div>
 
         {/* TIMELINE CONTAINER */}

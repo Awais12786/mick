@@ -5,27 +5,38 @@ import styles from './OurWork.module.css';
 
 const booksData = [
   {
-    category: "Educational Guide",
-    title: "Constitutional Sound Bites",
-    description: "150 Q&As about America's Founding documents",
-    features: ["U.S. Constitution & Bill of Rights", "Paperback & Kindle"],
-    image: "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&q=80&w=400",
-    link: "https://www.amazon.com/stores/David-Shestokas/author/B002G6UAGU?ref=ap_rdr&shoppingPortalEnabled=true"
+    category: "Podcast",
+    title: "The Doctor of Digital™ Podcast",
+    description: "Over 700+ episodes featuring bestselling authors, technologists, and innovators. Where thought leaders get heard and ideas get moving.",
+    features: ["700+ Episodes", "Global Reach"],
+    image: "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&q=80&w=400",
+    link: "https://spotify.com",
+    ctaText: "Listen on Spotify"
   },
   {
-    category: "Historical Narrative",
-    title: "Creating the Declaration of Independence",
-    description: "Inside the minds of Jefferson and Adams",
-    features: ["American Founding History", "Paperback & Kindle"],
-    image: "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=400",
-    link: "https://www.amazon.com/stores/David-Shestokas/author/B002G6UAGU?ref=ap_rdr&shoppingPortalEnabled=true"
+    category: "Newsletter",
+    title: "The Literary CPR Playbook",
+    description: "Daily field guide for leaders carrying a serious book. Strategies on writing what’s worth standing behind.",
+    features: ["Daily Insights", "Writing Strategies"],
+    image: "https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&q=80&w=400",
+    link: "https://linkedin.com",
+    ctaText: "Subscribe on LinkedIn"
+  },
+  {
+    category: "Co-Hosted Series",
+    title: "The Aftermath & More",
+    description: "A top 5% global podcast exploring deep cultural and relational healing.",
+    features: ["Top 5% Global", "Cultural Healing"],
+    image: "https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&q=80&w=400",
+    link: "#explore",
+    ctaText: "Explore Episodes"
   }
 ];
 
 export default function OurWork() {
   return (
     <section
-      id="books"
+      id="media"
       style={{
         width: '100%',
         padding: '4rem 1rem',
@@ -45,7 +56,7 @@ export default function OurWork() {
             fontFamily: "'Outfit', 'Inter', sans-serif"
           }}
         >
-          Publications &amp; Books
+          Media &amp; Digital Footprint
         </h2>
         <div
           style={{
@@ -65,8 +76,7 @@ export default function OurWork() {
             lineHeight: 1.6
           }}
         >
-          Explore David J. Shestokas&apos;s foundational books designed to make
-          America&apos;s legal history and constitutional principles accessible to everyone.
+          Explore G. Mick Smith's massive digital authority and thought leadership.
         </p>
       </div>
 
@@ -116,7 +126,7 @@ export default function OurWork() {
                 rel="noopener noreferrer"
                 className={styles.ctaButton}
               >
-                Get the Book →
+                {book.ctaText} →
               </a>
             </div>
 

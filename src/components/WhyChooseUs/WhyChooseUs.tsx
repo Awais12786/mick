@@ -6,24 +6,24 @@ import styles from './WhyChooseUs.module.css';
 
 const featuresData = [
   {
-    icon: 'work_history',
-    title: '38+ Years Experience',
-    text: 'A long and distinguished career in civil litigation, arbitration, and criminal prosecution.'
+    icon: 'school',
+    title: 'Former Campus Dean & VP',
+    text: 'Over 20 years leading academic strategy, curriculum transformations, and organizational turnarounds.'
   },
   {
-    icon: 'gavel',
-    title: 'State Arbitrator',
-    text: 'Appointed as a State of Illinois Arbitrator, resolving complex litigation cases.'
+    icon: 'mic',
+    title: '700+ Podcast Episodes',
+    text: 'Executive Producer and Host of The Doctor of Digital™ Podcast, establishing a massive footprint in executive media.'
   },
   {
-    icon: 'policy',
-    title: 'Constitutional Authority',
-    text: 'Author, speaker, and legal educator specializing in foundational American documents.'
+    icon: 'workspace_premium',
+    title: 'UCLA Ph.D. Scholar',
+    text: 'Doctor of Philosophy from UCLA, bringing rigorous analytical methodologies to book positioning.'
   },
   {
-    icon: 'shield',
-    title: 'Public Integrity Record',
-    text: 'Former Assistant State\'s Attorney and instrumental in expanding the AG\'s Public Integrity Bureau.'
+    icon: 'lightbulb',
+    title: '28+ Years in Consulting',
+    text: 'Chief Story Strategist helping elite executives turn lived experience into enduring intellectual capital.'
   }
 ];
 
@@ -54,11 +54,11 @@ export default function WhyChooseUs() {
           </span>
           
           <h2 className={styles.trustHeading}>
-            Why Choose David J. <span className={styles.trustHighlight}>Shestokas.</span>
+            Why Partner with Dr. <span className={styles.trustHighlight}>Mick Smith.</span>
           </h2>
           
           <p className={styles.trustDesc}>
-            David J. Shestokas combines extensive practical courtroom experience, public integrity service, and profound constitutional knowledge to provide outstanding legal consulting, litigation representation, and arbitration services.
+            An academic framework paired with real-world execution. Bringing over 25 years of institutional leadership, startup growth, and media authority to extract the high-value judgment trapped inside your career.
           </p>
           
           <Link href="#contact" className={styles.solidBtn}>
